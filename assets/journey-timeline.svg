@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270" role="img" aria-label="Journey: EPFL 2024-2025, HEIG-VD 2025-2029, EASY-S internship since Oct 2025, co-founding a company now">
+  <!--
+    Colours are mid-tones picked to keep at least ~3.5:1 contrast on BOTH
+    GitHub light (#ffffff) and GitHub dark (#0d1117) backgrounds.
+    Date pills carry their own fill, so they read the same on any theme.
+  -->
+  <style>
+    text  { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+    .pill { fill: #2B3A4A; stroke: #5F82A6; stroke-width: 1.5; }
+    .pill.now { fill: #5F82A6; stroke: #5F82A6; }
+    .date { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    .line { stroke: #5F82A6; stroke-width: 2; fill: none; stroke-linecap: round; }
+    .link { stroke: #5F82A6; stroke-width: 1.5; stroke-dasharray: 3 4; }
+    .node { fill: #5F82A6; }
+    .title { font-size: 14px; font-weight: 700; fill: #5F82A6; }
+    .org   { font-size: 14px; fill: #7A8491; }
+    .desc  { font-size: 12.5px; fill: #7A8491; }
+    .tag   { fill: none; stroke-width: 1.3; }
+    .tagt  { font-size: 10.5px; font-weight: 700; letter-spacing: 1px; }
+    .edu  { stroke: #8A63D2; fill: #8A63D2; }
+    .work { stroke: #5F82A6; fill: #5F82A6; }
+    .ven  { stroke: #2DA44E; fill: #2DA44E; }
+    .tag.edu, .tag.work, .tag.ven { fill: none; }
+    .tagt.edu, .tagt.work, .tagt.ven { stroke: none; }
+    .prog { font-size: 14px; font-weight: 700; fill: #2DA44E; }
+
+    .trunk { stroke-dasharray: 200; animation: draw 1.6s ease-out both; }
+    .item  { animation: fade .6s ease-out both; }
+    .i1 { animation-delay: .2s; } .i2 { animation-delay: .5s; } .i3 { animation-delay: .8s; }
+    .i4 { animation-delay: 1.1s; } .i5 { animation-delay: 1.4s; }
+    .pulse  { transform-origin: 202px 225px; animation: pulse 2s ease-out 2s infinite; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes draw  { from { stroke-dashoffset: 200; } to { stroke-dashoffset: 0; } }
+    @keyframes fade  { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+    @keyframes pulse { from { opacity: .7; transform: scale(1); } to { opacity: 0; transform: scale(2.8); } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- trunk -->
+  <path class="line trunk" d="M175 30 V225" />
+
+  <!-- EPFL -->
+  <g class="item i1">
+    <rect class="pill" x="1" y="18" width="150" height="24" rx="12" />
+    <text class="date" x="76" y="34" text-anchor="middle">2024 → 2025</text>
+    <path class="link" d="M151 30 H175" />
+    <path class="line" d="M175 30 H195" />
+    <circle class="node" cx="202" cy="30" r="5" />
+    <text x="218" y="35"><tspan class="title">BSc Computer Science</tspan><tspan class="org"> · EPFL</tspan></text>
+    <text class="desc" x="218" y="55">Foundations in mathematics, algorithms &amp; software engineering</text>
+    <rect class="tag edu" x="700" y="20" width="98" height="20" rx="10" />
+    <text class="tagt edu" x="749" y="34" text-anchor="middle" stroke="none">EDUCATION</text>
+  </g>
+
+  <!-- HEIG-VD -->
+  <g class="item i2">
+    <rect class="pill" x="1" y="83" width="150" height="24" rx="12" />
+    <text class="date" x="76" y="99" text-anchor="middle">2025 → 2029</text>
+    <path class="link" d="M151 95 H175" />
+    <path class="line" d="M175 95 H195" />
+    <circle class="node" cx="202" cy="95" r="5" />
+    <text x="218" y="100"><tspan class="title">BSc Software Engineering</tspan><tspan class="org"> · HEIG-VD</tspan></text>
+    <text class="desc" x="218" y="120">Application development &amp; information systems</text>
+    <rect class="tag edu" x="700" y="85" width="98" height="20" rx="10" />
+    <text class="tagt edu" x="749" y="99" text-anchor="middle" stroke="none">EDUCATION</text>
+  </g>
+
+  <!-- EASY-S -->
+  <g class="item i3">
+    <rect class="pill" x="1" y="148" width="150" height="24" rx="12" />
+    <text class="date" x="76" y="164" text-anchor="middle">OCT 2025 → NOW</text>
+    <path class="link" d="M151 160 H175" />
+    <path class="line" d="M175 160 H195" />
+    <circle class="node" cx="202" cy="160" r="5" />
+    <text x="218" y="165"><tspan class="title">IT Software Engineering Intern</tspan><tspan class="org"> · EASY-S</tspan></text>
+    <text class="desc" x="218" y="185">Endpoint &amp; patch management · client solutions · deployments</text>
+    <rect class="tag work" x="700" y="150" width="98" height="20" rx="10" />
+    <text class="tagt work" x="749" y="164" text-anchor="middle" stroke="none">WORK</text>
+  </g>
+
+  <!-- Company -->
+  <g class="item i4">
+    <rect class="pill now" x="1" y="213" width="150" height="24" rx="12" />
+    <text class="date" x="76" y="229" text-anchor="middle">NOW</text>
+    <path class="link" d="M151 225 H175" />
+    <path class="line" d="M175 225 H195" />
+    <circle class="ven pulse" cx="202" cy="225" r="5" />
+    <circle class="ven" cx="202" cy="225" r="5" />
+    <text x="218" y="230"><tspan class="title">Co-founder</tspan><tspan class="org"> · my own company </tspan><tspan class="prog">in progress</tspan><tspan class="prog cursor">_</tspan></text>
+    <text class="desc" x="218" y="250">Building something of our own with a friend, from scratch</text>
+    <rect class="tag ven" x="700" y="215" width="98" height="20" rx="10" />
+    <text class="tagt ven" x="749" y="229" text-anchor="middle" stroke="none">VENTURE</text>
+  </g>
+</svg>
