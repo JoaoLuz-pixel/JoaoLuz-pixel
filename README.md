@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:0F2847,70:5B2A86,100:00F5D4&height=260&section=header&text=Jo%C3%A3o%20Luz&fontSize=60&fontColor=E6FFFB&animation=twinkling&fontAlignY=40&desc=Software%20Engineering%20Student%20%C2%B7%20Founder%20%C2%B7%20Lausanne%20%F0%9F%87%A8%F0%9F%87%AD&descAlignY=62&descSize=17" width="100%" alt="João Luz" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:0F2847,70:5B2A86,100:00F5D4&height=260&section=header&text=Jo%C3%A3o%20Luz&fontSize=60&fontColor=E6FFFB&animation=twinkling&fontAlignY=40&desc=Software%20Engineering%20Student%20%C2%B7%20Founder%20%C2%B7%20Lausanne%20%F0%9F%87%A8%F0%9F%87%AD&descAlignY=62&descSize=17" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:EAEFF5,35:C9D6E8,70:D9C8EE,100:B5F0E6&height=260&section=header&text=Jo%C3%A3o%20Luz&fontSize=60&fontColor=1F2328&animation=twinkling&fontAlignY=40&desc=Software%20Engineering%20Student%20%C2%B7%20Founder%20%C2%B7%20Lausanne%20%F0%9F%87%A8%F0%9F%87%AD&descAlignY=62&descSize=17" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:EAEFF5,35:C9D6E8,70:D9C8EE,100:B5F0E6&height=260&section=header&text=Jo%C3%A3o%20Luz&fontSize=60&fontColor=1F2328&animation=twinkling&fontAlignY=40&desc=Software%20Engineering%20Student%20%C2%B7%20Founder%20%C2%B7%20Lausanne%20%F0%9F%87%A8%F0%9F%87%AD&descAlignY=62&descSize=17" width="100%" alt="João Luz" />
+</picture>
 
 <a href="https://github.com/JoaoLuz-pixel">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2DA44E&center=true&vCenter=true&width=620&lines=Computer+Science+%40+HEIG-VD;IT+Software+Engineering+Intern+%40+EASY-S;Co-founding+a+company+from+scratch+%F0%9F%9A%80;Endpoint+%26+patch+management+nerd;Java+%C2%B7+Python+%C2%B7+C%2B%2B+%C2%B7+C+%C2%B7+SQL" alt="Typing intro" />
