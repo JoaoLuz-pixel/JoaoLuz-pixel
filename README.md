@@ -7,7 +7,11 @@
 </picture>
 
 <a href="https://github.com/JoaoLuz-pixel">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2DA44E&center=true&vCenter=true&width=620&lines=Computer+Science+%40+HEIG-VD;IT+Software+Engineering+Intern+%40+EASY-S;Co-founding+a+company+from+scratch+%F0%9F%9A%80;Endpoint+%26+patch+management+nerd;Java+%C2%B7+Python+%C2%B7+C%2B%2B+%C2%B7+C+%C2%B7+SQL" alt="Typing intro" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=E6FFFB&center=true&vCenter=true&width=620&lines=Computer+Science+%40+HEIG-VD;IT+Software+Engineering+Intern+%40+EASY-S;Co-founding+a+company+from+scratch+%F0%9F%9A%80;Endpoint+%26+patch+management+nerd;Java+%C2%B7+Python+%C2%B7+C%2B%2B+%C2%B7+C+%C2%B7+SQL" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=1F2328&center=true&vCenter=true&width=620&lines=Computer+Science+%40+HEIG-VD;IT+Software+Engineering+Intern+%40+EASY-S;Co-founding+a+company+from+scratch+%F0%9F%9A%80;Endpoint+%26+patch+management+nerd;Java+%C2%B7+Python+%C2%B7+C%2B%2B+%C2%B7+C+%C2%B7+SQL" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=1F2328&center=true&vCenter=true&width=620&lines=Computer+Science+%40+HEIG-VD;IT+Software+Engineering+Intern+%40+EASY-S;Co-founding+a+company+from+scratch+%F0%9F%9A%80;Endpoint+%26+patch+management+nerd;Java+%C2%B7+Python+%C2%B7+C%2B%2B+%C2%B7+C+%C2%B7+SQL" alt="Typing intro" />
+  </picture>
 </a>
 
 <br/>
