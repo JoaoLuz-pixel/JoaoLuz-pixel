@@ -28,7 +28,7 @@
     .item  { animation: fade .6s ease-out both; }
     .i1 { animation-delay: .2s; } .i2 { animation-delay: .5s; } .i3 { animation-delay: .8s; }
     .i4 { animation-delay: 1.1s; } .i5 { animation-delay: 1.4s; }
-    .pulse  { transform-origin: 202px 225px; animation: pulse 2s ease-out 2s infinite; }
+    .pulse  { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out 2s infinite; }
     .cursor { animation: blink 1s steps(1) infinite; }
     @keyframes draw  { from { stroke-dashoffset: 200; } to { stroke-dashoffset: 0; } }
     @keyframes fade  { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
@@ -58,8 +58,9 @@
     <text class="date" x="76" y="99" text-anchor="middle">2025 → 2029</text>
     <path class="link" d="M151 95 H175" />
     <path class="line" d="M175 95 H195" />
-    <circle class="node" cx="202" cy="95" r="5" />
-    <text x="218" y="100"><tspan class="title">BSc Software Engineering</tspan><tspan class="org"> · HEIG-VD</tspan></text>
+    <circle class="ven pulse" cx="202" cy="95" r="5" />
+    <circle class="ven" cx="202" cy="95" r="5" />
+    <text x="218" y="100"><tspan class="title">BSc Software Engineering</tspan><tspan class="org"> · HEIG-VD </tspan><tspan class="prog">in progress</tspan><tspan class="prog cursor">_</tspan></text>
     <text class="desc" x="218" y="120">Application development &amp; information systems</text>
     <rect class="tag edu" x="700" y="85" width="98" height="20" rx="10" />
     <text class="tagt edu" x="749" y="99" text-anchor="middle" stroke="none">EDUCATION</text>
@@ -71,8 +72,9 @@
     <text class="date" x="76" y="164" text-anchor="middle">OCT 2025 → NOW</text>
     <path class="link" d="M151 160 H175" />
     <path class="line" d="M175 160 H195" />
-    <circle class="node" cx="202" cy="160" r="5" />
-    <text x="218" y="165"><tspan class="title">IT Software Engineering Intern</tspan><tspan class="org"> · EASY-S</tspan></text>
+    <circle class="ven pulse" cx="202" cy="160" r="5" />
+    <circle class="ven" cx="202" cy="160" r="5" />
+    <text x="218" y="165"><tspan class="title">IT Software Engineering Intern</tspan><tspan class="org"> · EASY-S </tspan><tspan class="prog">in progress</tspan><tspan class="prog cursor">_</tspan></text>
     <text class="desc" x="218" y="185">Endpoint &amp; patch management · client solutions · deployments</text>
     <rect class="tag work" x="700" y="150" width="98" height="20" rx="10" />
     <text class="tagt work" x="749" y="164" text-anchor="middle" stroke="none">WORK</text>
