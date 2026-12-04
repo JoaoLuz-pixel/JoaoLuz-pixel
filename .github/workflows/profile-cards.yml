@@ -12,6 +12,8 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4 # the action commits into the repo, so it must be checked out first
+
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           # Built-in token created by GitHub for this run only: no personal token needed.
