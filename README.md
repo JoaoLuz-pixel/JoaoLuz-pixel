@@ -39,7 +39,7 @@ public class JoaoLuz extends Engineer implements Founder {
 
     @Override
     public String motto() {
-        return "Build a vision. Understand the problem. Ship something reliable.";
+        return "Come up with a vision. Understand the problem. Ship something reliable.";
     }
 }
 ```
